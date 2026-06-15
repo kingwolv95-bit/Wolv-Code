@@ -1,0 +1,42 @@
+[
+  {
+    "name": "GET /health",
+    "status": 200,
+    "body": "{\"status\":\"ok\"}",
+    "duration": 2.0356476306915283
+  },
+  {
+    "name": "POST /workflow/state_run",
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}",
+    "duration": 2.058259963989258
+  },
+  {
+    "name": "POST /workflow/stream_run",
+    "status": 404,
+    "events": [
+      "{\"detail\":\"Not Found\"}"
+    ]
+  },
+  {
+    "name": "POST /graph/build",
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}",
+    "duration": 2.0517916679382324
+  },
+  {
+    "name": "GET /projects/summary",
+    "status": 404,
+    "body": "{\"detail\":\"Project not found\"}"
+  },
+  {
+    "name": "GET /repo/summaries",
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+  },
+  {
+    "name": "GET /search",
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+  }
+]

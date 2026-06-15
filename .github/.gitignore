@@ -1,0 +1,95 @@
+# Clear everything from staging
+git reset
+
+# Update .gitignore to exclude ALL these files
+@"
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+backend/dist/
+backend/build/
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project data
+data/
+*.db
+*.sqlite
+*.sqlite3
+.embeddings.json
+.index.json
+backend_catalog.json
+
+# Test outputs
+backend/backend_test_results.json
+backend/backend_verification_output.json
+backend/verify_out.txt
+
+# Backups
+*.backup
+main.py.backup
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Reports
+backend/reports/
+
+# Cache
+.cache/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8 -Force
+
+# Add the updated .gitignore
+git add .gitignore
+
+# Now add only source files (no cache, no build outputs)
+git add backend/app/*.py
+git add backend/app/**/*.py
+git add frontend/src/
+git add frontend/components/
+git add frontend/package.json
+git add frontend/tsconfig.json
+git add frontend/next.config.js
+git add frontend/.env.local.example
+git add README.md
+git add docs/
+git add scripts/*.py
+git add scripts/*.ps1
+git add setup.cfg
+git add .github/
+
+# Check what's staged now
+git status

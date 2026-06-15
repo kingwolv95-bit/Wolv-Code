@@ -1,0 +1,15 @@
+﻿node_modules/
+frontend/node_modules/
+**/node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+.env
+.embeddings.json
+.index.json
+backend_catalog.json
+md/
+artifacts/
+*.backup

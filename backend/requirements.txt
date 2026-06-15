@@ -1,0 +1,16 @@
+fastapi>=0.95,<1.0
+uvicorn[standard]>=0.22,<0.23
+# Use pydantic v1.x for compatibility with existing code; avoid forcing v2
+pydantic>=1.10,<2
+# pydantic-settings (compat layer) to support settings management when used
+pydantic-settings>=1.0,<2
+requests>=2.28,<3
+# networkx: allow stable 2.x/3.x within tested range
+networkx>=2.8,<3.4
+scikit-learn>=1.2,<2
+pytest>=7.2,<8
+pytest-cov>=4.0,<5
+psutil>=5.8,<6
+python-multipart>=0.0.5,<1
+flake8>=5.0,<7
+typing-extensions>=4.0

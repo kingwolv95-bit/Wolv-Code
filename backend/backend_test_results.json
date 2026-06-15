@@ -1,0 +1,209 @@
+[
+  {
+    "endpoint": "/health",
+    "method": "GET",
+    "description": "Health check",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/projects/summary",
+    "method": "GET",
+    "description": "Get projects summary",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/repo/summaries",
+    "method": "GET",
+    "description": "Get repository summaries",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/search?q=test",
+    "method": "GET",
+    "description": "Search functionality",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/memory/summary",
+    "method": "GET",
+    "description": "Memory summary",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/memory/query?kind=project",
+    "method": "GET",
+    "description": "Memory query",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/observability/logs?limit=10",
+    "method": "GET",
+    "description": "Observability logs",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/observability/metrics?limit=100",
+    "method": "GET",
+    "description": "Observability metrics",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/models",
+    "method": "GET",
+    "description": "List available models",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workflow/state_run",
+    "method": "POST",
+    "description": "Workflow state run",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workflow/stream_run",
+    "method": "POST",
+    "description": "Workflow stream run (SSE)",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workflow/status?run_id=test-run-123",
+    "method": "GET",
+    "description": "Get workflow status",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/graph/build",
+    "method": "POST",
+    "description": "Build dependency graph",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workspaces",
+    "method": "GET",
+    "description": "List workspaces",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workspace/preview",
+    "method": "POST",
+    "description": "Workspace preview",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workspace/validate",
+    "method": "POST",
+    "description": "Workspace validate",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workspace/approve",
+    "method": "POST",
+    "description": "Workspace approve",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workspace/apply",
+    "method": "POST",
+    "description": "Workspace apply",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/workspace/export",
+    "method": "POST",
+    "description": "Workspace export",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/chat",
+    "method": "POST",
+    "description": "Chat endpoint",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/chat/stream",
+    "method": "POST",
+    "description": "Chat stream (SSE)",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/ollama/status",
+    "method": "GET",
+    "description": "Ollama provider status",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  },
+  {
+    "endpoint": "/memory/add",
+    "method": "POST",
+    "description": "Memory add",
+    "status_code": "TIMEOUT",
+    "works": "NO",
+    "duration": 3.0,
+    "response_sample": "Connection timeout"
+  }
+]

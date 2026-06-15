@@ -1,0 +1,1 @@
+Context Query: {query}\nFiles: {files}\nMarker: CONTEXT_PROMPT_V1\n

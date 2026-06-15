@@ -1,0 +1,1 @@
+Assistant: You are the Supervisor agent. Use the following task to respond:\n\nTask: {task}\n\nMarker: SUPERVISOR_PROMPT_V1\n
